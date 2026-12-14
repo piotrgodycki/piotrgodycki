@@ -22,11 +22,6 @@ e-commerce/       headless shop on Vercel + Cloudflare, agent-ready checkout
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,java,spring,vite,webpack,pnpm,docker,aws,githubactions,azure,vercel,cloudflare,linux,bash&theme=dark&perline=17" alt="stack" />
 
-### `$ git log --stat`
-
-<img src="https://github-readme-stats.vercel.app/api?username=piotrgodycki&show_icons=true&hide_border=true&count_private=true&theme=chartreuse-dark&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9&rank_icon=github" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piotrgodycki&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&langs_count=6" height="165" alt="langs" />
-
 ```console
 piotr@github:~$ exit
 ```
