@@ -1,3 +1,7 @@
-<!-- piotrgodycki / profile README -->
+<img src="./banner.png" width="100%" alt="Piotr Godycki — Full Stack Developer, Forward Deployed Engineer, AEM Developer, Frontend Developer" />
 
-<img src="./matrix.svg" width="100%" alt="piotrgodycki@github:~$ whoami — piotr godycki — full stack developer, forward deployed engineer, AEM developer, frontend developer: AEM as a Cloud Service, frontend & tooling, agentic devops, AI code review, Core Web Vitals; stack AEM, Sling, HTL, Java, TypeScript, React, Node.js, Docker, AWS" />
+I build on **AEM as a Cloud Service** and around it: frontend, tooling, and lately agentic devops, meaning AI code review, quality gates in CI, and performance budgets that catch regressions before they merge.
+
+**Stack** &nbsp; AEM, Sling, HTL, Java, TypeScript, JavaScript, React, Node.js  
+**Build** &nbsp; Vite, Webpack, pnpm, ESLint, Bash, Linux  
+**Infra** &nbsp; Docker, AWS, GitHub Actions, Vercel, Cloudflare
