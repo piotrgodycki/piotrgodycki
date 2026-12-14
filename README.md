@@ -2,4 +2,4 @@
 
 <img src="./matrix.svg" width="100%" alt="piotr@github:~$ whoami — piotr godycki, software engineer: AEM as a Cloud Service, frontend & tooling, agentic devops, AI code review, Core Web Vitals; stack TS, React, Node.js, Java, Sling, AWS, Docker" />
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,java,vite,webpack,pnpm,docker,aws,githubactions,azure,vercel,cloudflare,linux,bash&theme=dark&perline=16" alt="stack" />
+<img src="./tools.svg" width="100%" alt="Stack: AEM, Sling, Java, TypeScript, JavaScript, React, Node.js, Vite, Webpack, pnpm, Docker, AWS, GitHub Actions, Vercel, Cloudflare, Linux, Bash" />
