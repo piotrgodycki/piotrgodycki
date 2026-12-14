@@ -21,7 +21,3 @@ e-commerce/       headless shop on Vercel + Cloudflare, agent-ready checkout
 ### `$ which tools`
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,java,spring,vite,webpack,pnpm,docker,aws,githubactions,azure,vercel,cloudflare,linux,bash&theme=dark&perline=17" alt="stack" />
-
-```console
-piotr@github:~$ exit
-```
