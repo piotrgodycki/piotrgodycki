@@ -1,4 +1,4 @@
-<img src="./banner.png" width="100%" alt="Full Stack Developer, Forward Deployed Engineer, AEM Developer, Frontend Developer, E2E Solutions" />
+<img src="./banner.png" width="100%" alt="Full Stack Developer, Forward Deployed Engineer, AEM Developer, Frontend Developer, AI Native" />
 
 I build on **AEM as a Cloud Service** and around it: frontend, tooling, and lately agentic devops, meaning AI code review, quality gates in CI, and performance budgets that catch regressions before they merge.
 
